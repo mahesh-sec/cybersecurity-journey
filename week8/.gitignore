@@ -1,0 +1,4 @@
+# never commit packet captures (large, contain malicious traffic)
+*.pcap
+*.pcapng
+pcap/
